@@ -1,1 +1,1 @@
-[Return to Home Page] (https://github.com/joksanxfr/GD-Imagine-KB/wiki)
+[Return to Home Page](https://github.com/joksanxfr/GD-Imagine-KB/wiki)
