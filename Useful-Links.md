@@ -4,6 +4,9 @@ This page contains useful links for owners to find information, ask questions, a
 
 ## Facebook Groups
 
+1. [Grand Design Imagine 2400BH/2800BH Owners](https://www.facebook.com/groups/imaginebunkhouseowners)
+
+
 ## Forums
 
 ## Articles
